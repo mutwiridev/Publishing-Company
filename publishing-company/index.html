@@ -21,9 +21,644 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <link rel="icon" type="image/png" href="./src/images/educa.jpg" />
+
   </head>
   <body>
-    <h1>Publishing Company</h1>
+    <!-- header start -->
+     <header class="header">
+      <div class="header-top">
+        <div class="header-social-icons">
+          <a href="#" class="header-social-icon">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" class="header-social-icon">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="header-social-icon">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="header-social-icon">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </div>
+
+        <div>
+          <a href="#" class="header-logo-link">
+            <p class="logo-text--main">PUBLISHING<span> COMPANY</span></p>
+            <p class="logo-text-sub">Book Publishing Company</p>
+          </a>
+        </div>
+        <div>
+          <form class="header-search">
+            <input
+              type="search"
+              placeholder="search"
+              class="header-search-input"
+            />
+            <button class="header-search-button">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="header-bottom">
+        <nav class="header-nav">
+          <ol class="header-nav-list">
+            <li class="header-nav-item"><a href="#">Home</a></li>
+            <li class="header-nav-item"><a href="#">About</a></li>
+            <li class="header-nav-item"><a href="#">New Releases</a></li>
+            <li class="header-nav-item"><a href="#">Blog</a></li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <!-- header end -->
+
+    <!-- HERO SECTION STARTS HERE -->
+    <section class="hero-section">
+      <div class="hero-textbox">
+        <h2 class="hero-tagline-main">
+          Good books don't give up all their secrets at once
+        </h2>
+        <p class="hero-tagline-sub">
+          Discover the joy of reading with our curated collection of bestsellers
+          and hidden gems.
+        </p>
+        <div class="hero-ctas">
+          <a href="#" class="hero-cta hero-cta--main">Explore Books</a>
+          <a href="#" class="hero-cta hero-cta--secondary">Subscribe Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERO SECTION ENDS HERE -->
+
+    <!-- BOOKS CATEGORY SECTION-->
+
+    <div class="book-categories">
+      <div class="book-category-card">
+        <div class="book-category-image-wrapper">
+          <img src="./src/images/unicorn.png" alt="unicorn" />
+        </div>
+        <h3 class="book-category-title">Children's Book</h3>
+        <p class="book-category-description">
+          The book tells the exciting story of the past through fun characters,
+          colorful adventures, and simple explanations that make history come
+          alive for young readers.
+        </p>
+      </div>
+
+      <div class="book-category-card">
+        <div class="book-category-image-wrapper">
+          <img src="./src/images/love-books.png" alt="love-books" />
+        </div>
+        <h3 class="book-category-title">Romance</h3>
+        <p class="book-category-description">
+          The book tells a gentle romance between two people who unexpectedly
+          fall in love, discovering connection, healing, and hope through shared
+          moments and growing trust.
+        </p>
+      </div>
+
+      <div class="book-category-card">
+        <div class="book-category-image-wrapper">
+          <img src="./src/images/blueprint.png" alt="architecture" />
+        </div>
+        <h3 class="book-category-title">Art & Architecture</h3>
+        <p class="book-category-description">
+          A visual journey through design, creativity, and structural beauty
+          across different cultures and eras.
+        </p>
+      </div>
+
+      <div class="book-category-card">
+        <div class="book-category-image-wrapper">
+          <img src="./src/images/scroll.png" alt="history-book" />
+        </div>
+        <h3 class="book-category-title">History</h3>
+        <p class="book-category-description">
+          The book explores major historical events through compelling stories,
+          offering insight into the people, cultures, and moments that shaped
+          the past.
+        </p>
+      </div>
+    </div>
+
+    <!-- BOOKS CATEGORY SECTION ENDS HERE -->
+
+    <!-- * start of statistics section */ -->
+    <div class="stats">
+      <div class="stat">
+        <h3 class="stat-count">900,000</h3>
+        <p class="stat-description">new readers</p>
+      </div>
+
+      <div class="stat">
+        <h3 class="stat-count">30,000</h3>
+        <p class="stat-description">books published</p>
+      </div>
+
+      <div class="stat">
+        <h3 class="stat-count">$200,000</h3>
+        <p class="stat-description">revenue generated</p>
+      </div>
+
+      <div class="stat">
+        <h3 class="stat-count">6,000</h3>
+        <p class="stat-description">registerd authors</p>
+      </div>
+    </div>
+
+    <!-- /*end of statistics section*/ -->
+
+    <!--title start-->
+
+    <div class="title">
+      <p class="title--sub">books</p>
+      <h2 class="title--main">new Releases</h2>
+    </div>
+
+    <!--end title-->
+
+    <!--books section-->
+
+    <section class="books section">
+      <div class="books-container">
+        <!-- Book 1 -->
+        <div class="book-card">
+          <div class="book-card-image-wrapper">
+            <img
+              src="./src/images/atomic-habbits.jpg"
+              alt="Atomic Habits book cover"
+            />
+          </div>
+
+          <div class="book-details">
+            <p class="book-details-price">$25.00</p>
+            <h3 class="book-details-title">Atomic Habits</h3>
+            <p class="book-details-author">by James Clear</p>
+
+            <div class="book-actions">
+              <a
+                href="#"
+                class="book-action"
+                title="Add to cart"
+                aria-label="Add to cart"
+              >
+                <i class="fa-solid fa-cart-shopping"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="More like this"
+                aria-label="More like this"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="Add to wishlist"
+                aria-label="Add to wishlist"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="View details"
+                aria-label="View details"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="book-card">
+          <div class="book-card-image-wrapper">
+            <img
+              src="./src/images/educa.jpg"
+              alt="Hack Your Education book cover"
+            />
+          </div>
+
+          <div class="book-details">
+            <p class="book-details-price">$22.00</p>
+            <h3 class="book-details-title">Hack Your Education</h3>
+            <p class="book-details-author">by Jonathan Fritzler</p>
+
+            <div class="book-actions">
+              <a
+                href="#"
+                class="book-action"
+                title="Add to cart"
+                aria-label="Add to cart"
+              >
+                <i class="fa-solid fa-cart-shopping"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="More like this"
+                aria-label="More like this"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="Add to wishlist"
+                aria-label="Add to wishlist"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="View details"
+                aria-label="View details"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="book-card">
+          <div class="book-card-image-wrapper">
+            <img
+              src="./src/images/show-work.jpg"
+              alt="Show Your Work book cover"
+            />
+          </div>
+
+          <div class="book-details">
+            <p class="book-details-price">$28.00</p>
+            <h3 class="book-details-title">Show Your Work</h3>
+            <p class="book-details-author">by Austin Kleon</p>
+
+            <div class="book-actions">
+              <a
+                href="#"
+                class="book-action"
+                title="Add to cart"
+                aria-label="Add to cart"
+              >
+                <i class="fa-solid fa-cart-shopping"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="More like this"
+                aria-label="More like this"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="Add to wishlist"
+                aria-label="Add to wishlist"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="View details"
+                aria-label="View details"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="book-card">
+          <div class="book-card-image-wrapper">
+            <img src="./src/images/hooked.jpg" alt="Hooked book cover" />
+          </div>
+
+          <div class="book-details">
+            <p class="book-details-price">$18.00</p>
+            <h3 class="book-details-title">Hooked</h3>
+            <p class="book-details-author">by Ryan Hoover</p>
+
+            <div class="book-actions">
+              <a
+                href="#"
+                class="book-action"
+                title="Add to cart"
+                aria-label="Add to cart"
+              >
+                <i class="fa-solid fa-cart-shopping"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="More like this"
+                aria-label="More like this"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="Add to wishlist"
+                aria-label="Add to wishlist"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="View details"
+                aria-label="View details"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Book 5 -->
+        <div class="book-card">
+          <div class="book-card-image-wrapper">
+            <img
+              src="./src/images/eat-beutiful.webp"
+              alt="Eat Beautiful book cover"
+            />
+          </div>
+
+          <div class="book-details">
+            <p class="book-details-price">$22.00</p>
+            <h3 class="book-details-title">Eat Beautiful</h3>
+            <p class="book-details-author">by Wendy Rone</p>
+
+            <div class="book-actions">
+              <a
+                href="#"
+                class="book-action"
+                title="Add to cart"
+                aria-label="Add to cart"
+              >
+                <i class="fa-solid fa-cart-shopping"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="More like this"
+                aria-label="More like this"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="Add to wishlist"
+                aria-label="Add to wishlist"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+              <a
+                href="#"
+                class="book-action"
+                title="View details"
+                aria-label="View details"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--end of books section-->
+
+    <!--testimonies-->
+
+    <section class="testimonies-section">
+      <div class="title">
+        <p class="title--sub" u-text-white>testimonies</p>
+        <h2 class="title--main u-text-white">our customers love us</h2>
+      </div>
+      <div class="testimonies-container">
+        <!-- Testimony 1 -->
+        <div class="testimony-card">
+          <p class="testimony-text">
+            “Working with this publishing team was an incredible experience.
+            They respected my vision and delivered a beautifully published book
+            on time.”
+          </p>
+
+          <div class="testimony-author">
+            <img
+              src="./src/images/34.jpg"
+              alt="William T Albretht"
+              class="testimony-author-avator"
+            />
+            <div class="testimony-author-details">
+              <h3 class="testimony-author-name">William T. Albretht</h3>
+              <p class="testimony-author-position">Marketing Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimony 2 -->
+        <div class="testimony-card">
+          <p class="testimony-text">
+            “Very professional work. The design is clean, responsive, and
+            user-friendly. I’d definitely recommend this service.”
+          </p>
+
+          <div class="testimony-author">
+            <img
+              src="./src/images/30.jpg"
+              alt="Sarah K."
+              class="testimony-author-avator"
+            />
+            <div class="testimony-author-details">
+              <h3 class="testimony-author-name">Sarah K.</h3>
+              <p class="testimony-author-position">Entrepreneur</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimony 3 -->
+        <div class="testimony-card">
+          <p class="testimony-text">
+            “A reliable and creative publishing company. They helped turn my
+            manuscript into a professional, market-ready book.”
+          </p>
+
+          <div class="testimony-author">
+            <img
+              src="./src/images/91.jpg"
+              alt="Michael O."
+              class="testimony-author-avator"
+            />
+            <div class="testimony-author-details">
+              <h3 class="testimony-author-name">Michael O.</h3>
+              <p class="testimony-author-position">Entrepreneur</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--end of testimonies-->
+
+    <!--start blogs-->
+    <section class="blogs-section">
+      <div class=" blogs-container">
+        <!-- Blog Card 1 -->
+        <section class="blogs-section">
+  <div class="blogs-container">
+
+    <!-- Blog Card 1 -->
+    <div class="blog-card">
+      <div class="blog-card-img-wrapper">
+        <img
+          src="./src/images/blog1.jpg"
+          alt="Featured image for local reading club"
+        />
+      </div>
+      <div class="blog-details">
+        <div class="blog-date">
+          <span class="blog-date-day">20</span>
+          <span class="blog-date-month">Jan</span>
+          <span class="blog-date-year">2026</span>
+        </div>
+        <a href="#" class="blog-link">
+          <h3>Starting a Local Reading Club</h3>
+        </a>
+        <p class="blog-excerpt">
+          We’re excited to launch our local reading club—a space for book lovers to connect, share ideas, and rediscover the joy of reading together.
+        </p>
+      </div>
+    </div>
+
+    <!-- Blog Card 2 -->
+    <div class="blog-card">
+      <div class="blog-card-img-wrapper">
+        <img
+          src="./src/images/blog2.jpg"
+          alt="Featured image for developing love for reading"
+        />
+      </div>
+      <div class="blog-details">
+        <div class="blog-date">
+          <span class="blog-date-day">29</span>
+          <span class="blog-date-month">Jan</span>
+          <span class="blog-date-year">2026</span>
+        </div>
+        <a href="#" class="blog-link">
+          <h3>Developing a Love for Reading</h3>
+        </a>
+        <p class="blog-excerpt">
+          Developing a love for reading starts with choosing books that truly interest you and reading at your own pace.
+        </p>
+      </div>
+    </div>
+
+    <!-- Blog Card 3 -->
+    <div class="blog-card">
+      <div class="blog-card-img-wrapper">
+        <img
+          src="./src/images/blog3.jpg"
+          alt="Featured image for best romance novels 2026"
+        />
+      </div>
+      <div class="blog-details">
+        <div class="blog-date">
+          <span class="blog-date-day">01</span>
+          <span class="blog-date-month">Feb</span>
+          <span class="blog-date-year">2026</span>
+        </div>
+        <a href="#" class="blog-link">
+          <h3>Best Romance Novels for 2026</h3>
+        </a>
+        <p class="blog-excerpt">
+          Whether you love small‑town charm, rivals‑to‑lovers heat, fake dates, or sweeping emotional journeys, 2026 has a mix of comfort reads and bold new voices to fall for.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- end blog -->
+
+<!-- footer start -->
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h4>Connect</h4>
+      <p>Far far away, behind the word mountains, far from the countries.</p>
+      <div class="social-icons">
+        <a href="#"><img src="./src/images/facebook-app-symbol.png" alt="Facebook"></a>
+        <a href="#"><img src="./src/images/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="./src/images/twitter.png" alt="Twitter"></a>
+        <a href="#"><img src="./src/images/tik-tok.png" alt="Tiktok"></a>
+        
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h4>Extra Links</h4>
+      <ul>
+        <li><a href="#">Affiliate Program</a></li>
+        <li><a href="#">Business Services</a></li>
+        <li><a href="#">Education Services</a></li>
+        <li><a href="#">Gift Cards</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Join Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Privacy And Policy</a></li>
+        <li><a href="#">Terms And Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Reach Out</h4>
+      <p><span class="icon">📍</span> 203 Nyeri, Kenya</p>
+      <p><span class="icon">📞</span> +254 712 545 223</p>
+      <p><span class="icon">✉️</span> info@pub.co.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026. Built with ♥ by mutwiridev
+  </div>
+
+  <a href="#" class="scroll-top">↑</a>
+</footer>
+
+<!-- footer end -->
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
